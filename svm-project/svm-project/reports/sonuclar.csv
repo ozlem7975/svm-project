@@ -1,0 +1,5 @@
+Model,Accuracy,Precision,Recall,F1,TN,FP,FN,TP
+Baz çizgi (hep Normal),0.846,0.0,0.0,0.0,110,0,20,0
+"SVM (sıfırdan, linear)",0.823,0.462,0.9,0.61,89,21,2,18
+"SVM (sklearn, linear, en iyi)",0.915,0.667,0.9,0.766,101,9,2,18
+"SVM (sklearn, RBF, en iyi C/gamma)",0.892,0.6,0.9,0.72,98,12,2,18
